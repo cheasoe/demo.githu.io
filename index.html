@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ezecom Complete Page</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Optional External CSS -->
+  <link rel="stylesheet" href="/style/style.css" />
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./img/programmer_10679203.png" alt="Ezecom Logo" width="32" height="32" class="me-2" />
+        ezecom
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_home"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_business"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_development"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_services"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_key_clients"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_social"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_payments"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_network"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-key="nav_contact"></a></li>
+        </ul>
+        <form class="d-flex me-2" role="search">
+          <input class="form-control me-2" type="search" placeholder="" aria-label="Search" id="searchInput">
+        </form>
+        <select class="form-select w-auto" id="langSwitcher" aria-label="Change language">
+          <option value="km">ភាសាខ្មែរ</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-grow-1">
+    <!-- Hero Section -->
+    <section class="py-5 bg-light text-center">
+      <div class="container">
+        <h1 id="heroTitle" class="display-5"></h1>
+        <p id="heroDesc" class="lead"></p>
+        <a href="#" id="ctaBtn" class="btn btn-primary btn-lg"></a>
+        <div class="mt-4">
+          <img src="./img/programmer.png" alt="Programmer with laptop" class="img-fluid rounded">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-5">
+      <div class="container">
+        <h2 id="servicesTitle" class="text-center mb-5"></h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <video controls preload="metadata" class="card-img-top" title="Service Video 1">
+                <source src="/videvo/Recording1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <div class="card-body">
+                <h3 id="video1Title" class="card-title"></h3>
+                <p id="video1Desc" class="card-text"></p>
+                <a href="#" class="btn btn-outline-primary" id="video1Link"></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <video controls preload="metadata" class="card-img-top" title="Service Video 2">
+                <source src="/videvo/Recording.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <div class="card-body">
+                <h3 id="video2Title" class="card-title"></h3>
+                <p id="video2Desc" class="card-text"></p>
+                <a href="#" class="btn btn-outline-primary" id="video2Link"></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <video controls preload="metadata" class="card-img-top" title="Service Video 3">
+                <source src="/videvo/Recording 2025-07-09 132622.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <div class="card-body">
+                <h3 id="video3Title" class="card-title"></h3>
+                <p id="video3Desc" class="card-text"></p>
+                <a href="#" class="btn btn-outline-primary" id="video3Link"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2 id="contactTitle" class="text-center mb-4"></h2>
+        <p id="contactDesc" class="text-center mb-4"></p>
+        <form action="#" method="post" class="mx-auto" style="max-width:600px;">
+          <div class="mb-3">
+            <input type="text" class="form-control" id="fullname" name="fullname" placeholder="" required>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <input type="email" class="form-control" id="email" name="email" placeholder="" required>
+            </div>
+            <div class="col-md-6">
+              <input type="tel" class="form-control" id="phone" name="phone" placeholder="" required>
+            </div>
+          </div>
+          <div class="mb-3">
+            <textarea id="message" name="message" class="form-control" rows="5" placeholder=""></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" id="contactBtn" class="btn btn-primary"></button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white mt-auto py-4">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div class="d-flex gap-3">
+          <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div>
+          <span id="appDownloadText"></span>
+          <a href="#" class="text-white ms-2"><i class="fab fa-apple"></i></a>
+          <a href="#" class="text-white ms-2"><i class="fab fa-google-play"></i></a>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4 col-lg-2 mb-3">
+          <h5 id="footerBizTitle"></h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white" data-key="footer_internet"></a></li>
+            <li><a href="#" class="text-white" data-key="footer_network"></a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-2 mb-3">
+          <h5 id="footerSmbTitle"></h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white" data-key="footer_smb_internet"></a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="text-center mt-3">&copy; 2025 Ezecom. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/javascript/lang-switcher.js"></script>
+</body>
+
+</html>
